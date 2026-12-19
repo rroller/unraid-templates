@@ -10,7 +10,7 @@
   <Category>Tools:</Category>
   <WebUI>http://[IP]:[PORT:5050]/</WebUI>
   <TemplateURL>https://github.com/rroller/unraid-templates/blob/master/ronnieroller.com/pgadmin.xml</TemplateURL>
-  <Icon>http://i.imgur.com/N4wDUnJ.png</Icon>
+  <Icon>https://raw.githubusercontent.com/rroller/unraid-templates/master/images/pgadmin-icon.png</Icon>
   <ExtraParams/>
   <DateInstalled>1512359010</DateInstalled>
   <Description>pgAdmin is the most popular and feature rich Open Source administration and development platform for PostgreSQL, the most advanced Open Source database in the world</Description>

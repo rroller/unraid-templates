@@ -19,7 +19,7 @@ curl -X POST --data-urlencode "url={{url}}" http://{{address}}:{{port}}/youtube-
   <Category>Downloaders:</Category>
   <WebUI>http://[IP]:[PORT:8080]/youtube-dl</WebUI>
   <TemplateURL>https://github.com/rroller/unraid-templates/tree/master/ronnieroller.com/youtube-dl-server.xml</TemplateURL>
-  <Icon>https://i.imgur.com/taKLB37.png</Icon>
+  <Icon>https://raw.githubusercontent.com/rroller/unraid-templates/master/images/youtube-dl-server-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <DateInstalled>1533428737</DateInstalled>
