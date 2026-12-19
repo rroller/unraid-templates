@@ -17,7 +17,7 @@ Written in Golang using youtube-dl and ffmpeg for conversion.</Overview>
   <Category>Tools: MediaApp:Video</Category>
   <WebUI>http://[IP]:[PORT:3000]/</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/I7iwfnF.png</Icon>
+  <Icon>https://raw.githubusercontent.com/rroller/unraid-templates/master/images/media-roller-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

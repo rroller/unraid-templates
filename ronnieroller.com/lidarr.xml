@@ -14,7 +14,7 @@
   <Category>Downloaders: MediaApp:Music</Category>
   <WebUI>http://[IP]:[PORT:8686]/</WebUI>
   <TemplateURL>https://github.com/rroller/unraid-templates/tree/master/ronnieroller.com/lidarr.xml</TemplateURL>
-  <Icon>http://i.imgur.com/tWOwRrb.png</Icon>
+  <Icon>https://raw.githubusercontent.com/rroller/unraid-templates/master/images/lidarr-icon.png</Icon>
   <ExtraParams/>
   <DateInstalled>1512529038</DateInstalled>
   <Description>Lidarr is a music collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new tracks from your favorite artists and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.&#xD;

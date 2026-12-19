@@ -18,7 +18,7 @@ Source: https://github.com/elad-bar/DahuaVTO2MQTT</Overview>
   <Category>HomeAutomation:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/OAg2gT1.png</Icon>
+  <Icon>https://raw.githubusercontent.com/rroller/unraid-templates/master/images/dahuavto2mqtt-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

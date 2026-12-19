@@ -15,7 +15,7 @@ See https://github.com/skibish/ddns/blob/master/README.md on how to configure th
   <Category>Tools:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/NFr4J1k.png</Icon>
+  <Icon>https://raw.githubusercontent.com/rroller/unraid-templates/master/images/ddns-icon.png</Icon>
   <ExtraParams/>
   <PostArgs>-conf-file /config/.ddns.yml</PostArgs>
   <CPUset/>
